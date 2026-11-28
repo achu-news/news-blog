@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "Spain Votes Today as EU Leaders Fail on Budget — November 29, 2026"
-date: 2026-11-29 07:45:00 +0900
+date: 2026-11-29 07:30:00 +0900
 headline: "Spain Votes Today as EU Leaders Fail on Budget"
 permalink: /2026/11/29/daily-briefing/
 ---

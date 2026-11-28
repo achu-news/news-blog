@@ -2,7 +2,7 @@
 layout: post
 lang: ja
 title: "スペイン総選挙きょう投開票、EU予算は合意できず｜11月29日のニュースとお金"
-date: 2026-11-29 07:45:00 +0900
+date: 2026-11-29 07:30:00 +0900
 categories: [ニュース, 経済]
 headline: "スペイン総選挙きょう投開票、EU予算は合意できず"
 permalink: /2026/11/29/daily-briefing/
