@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "S&P 500 posts best week since April 2025 as Fed hike looms — November 30, 2026"
-date: 2026-11-30 07:50:00 +0900
+date: 2026-11-30 07:30:00 +0900
 headline: "S&P 500 posts best week since April 2025 as Fed hike looms"
 permalink: /2026/11/30/daily-briefing/
 ---
