@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "U.S. Jobs Unexpectedly Shrink as AI Selloff Hits Nasdaq — December 5, 2026"
-date: 2026-12-05 07:50:00 +0900
+date: 2026-12-05 07:37:30 +0900
 headline: "U.S. Jobs Unexpectedly Shrink as AI Selloff Hits Nasdaq"
 permalink: /2026/12/05/daily-briefing/
 ---

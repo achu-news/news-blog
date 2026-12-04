@@ -2,7 +2,7 @@
 layout: post
 lang: ja
 title: "米雇用が予想外の減少、AI株安でナスダック2.4%安｜12月5日のニュースとお金"
-date: 2026-12-05 07:50:00 +0900
+date: 2026-12-05 07:37:30 +0900
 categories: [ニュース, 経済]
 headline: "米雇用が予想外の減少、AI株安でナスダック2.4%安"
 permalink: /2026/12/05/daily-briefing/
