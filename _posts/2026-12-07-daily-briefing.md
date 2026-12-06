@@ -1,43 +1,42 @@
 ---
 layout: post
 lang: ja
-title: "OpenAI報道で米AI株急落、日経平均は6万円割れ｜12月7日のニュースとお金"
+title: "OpenAIの売上報道でAI株安、日経平均は6万円割れ　今週はFOMC｜12月7日のニュースとお金"
 date: 2026-12-07 07:37:52 +0900
 categories: [ニュース, 経済]
-headline: "OpenAI報道で米AI株急落、日経平均は6万円割れ"
+headline: "OpenAIの売上報道でAI株安、日経平均は6万円割れ　今週はFOMC"
 permalink: /2026/12/07/daily-briefing/
 ---
 
 ## 今日のポイント
 
-先週金曜（12月4日）、「AIブームは本当にお金を生むのか」という疑いが一気に表に出ました。米ウォール・ストリート・ジャーナル紙がOpenAIの売上の伸び悩みを報じ、米ハイテク株が急落。東京市場でも日経平均が[1,665円安の5万9,944円73銭](https://minkabu.jp/news/4678983)となり、6万円を割り込みました。今週は米FOMC（12月8〜9日）と国会の会期末（12日）が控え、「AI株の調整」「金利」「政治」が重なる一週間です。
+先週金曜（12月4日）の取引では、米紙ウォール・ストリート・ジャーナルがOpenAIの売上高は社内目標を下回るペースだと報じ、米ハイテク株が下落しました。東京市場でも日経平均は[5万9,944円73銭](https://minkabu.jp/news/4678983)となり、6万円を割り込みました。今週は米連邦公開市場委員会（FOMC、米国時間12月8〜9日）と国会の会期末（12日）が控えています。
 
 ## 今日の羅針盤（Compass Insight）
 
-今回の下げの本質は、特定の企業の悪材料というより「期待の置き場所」の問題です。OpenAIの年換算売上は[約500億ドルで、社内目標を約2割下回った](https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/)と報じられました。OpenAIに巨額の計算資源を提供するNvidiaやOracleが大きく売られたのは、AI関連の株価が「今後も急成長が続く」前提で買われていたからです。同じ日に[11月の米雇用が6,000人減](https://stockanalysis.com/news/us-jobs-report-november-2026/)と出たことも、景気への不安を重ねました。
+米紙ウォール・ストリート・ジャーナルの報道を伝えた[ロイターによると](https://www.streetinsider.com/Reuters/OpenAI%2Btrails%2Binternal%2Bfourth-quarter%2Brevenue%2Btargets%2C%2BWSJ%2Breports/27436410.html)、OpenAIの11月末時点の年換算売上高は約500億ドルで、2カ月前からほぼ横ばい、10〜12月期の社内目標を約2割下回る水準でした。投資家の間では、AI向けの巨額投資がどれだけ利益につながるかが改めて問われています。同じ日に[11月の米非農業部門雇用者数が6,000人減](https://www.bls.gov/news.release/archives/empsit_12042026.htm)と発表され、景気への懸念も重なりました。
 
-家計への影響で見ると、日経平均は半導体・AI関連の比重が高いため、新NISAなどで日本株の投資信託やインデックスを持つ人は、基準価額の振れが大きくなりやすい局面です。一方、ドル円は[161円台](https://api.frankfurter.app/latest?from=USD&to=JPY)と円安水準が続いており、輸入品や光熱費の負担感は変わりません。ガソリンも補助金の縮小で[12月中に目安価格が5円分上がる](https://kumanichi.com/articles/2064606)予定で、生活コストの面では逆風が続きます。
+家計への影響で見ると、日経平均に連動する投資信託は、指数への影響が大きいAI・半導体関連株の値動きに左右されることがあります。ドル円は12月4日の[ECB参考レート換算で1ドル161.05円](https://api.frankfurter.dev/v1/2026-12-04?from=USD&to=JPY)と、輸入品や光熱費の負担が意識される円安水準でした。ガソリン補助の基準価格は[12月中に1リットルあたり計5円引き上げられる予定](https://www.nenryo-teigakuhikisage.go.jp/assets/pdf/261106_%E5%9F%BA%E6%BA%96%E4%BE%A1%E6%A0%BC%E3%81%AE%E6%AE%B5%E9%9A%8E%E7%9A%84%E3%81%AA%E5%BC%95%E4%B8%8A%E3%81%92%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E8%A3%9C%E5%8A%A9%E4%BA%8B%E6%A5%AD%E8%80%85%EF%BC%89.pdf)ですが、店頭価格の動きは原油や為替などにも左右されます。
 
-短期では、今週のFOMCの結果と、Nvidiaの決算書類（10-Q）がいつ提出されるかに注目です。中長期では、AI投資が売上と利益で回収できるのか、企業の決算で一つずつ確かめる局面が続く可能性があります。値動きに一喜一憂せず、積立投資は期間と金額を分散して続けるという基本が、こうした局面ほど効いてきます。
+短期では、今週のFOMCの結果と、Nvidiaが四半期報告書（10-Q）をいつ提出するかに注目です。中長期では、AI投資が売上と利益につながるかが、各社の決算で問われます。投資信託を保有している場合は、日々の値動きに加え、保有商品が特定の業種に偏っていないかも確認しておきたいところです。
 
 ## 今日のニュース
 
 ### 日本
-- 日経平均は12月4日、7日ぶりに急反落。[前日比1,665円安の5万9,944円73銭](https://minkabu.jp/news/4678983)。OpenAIの業績報道をきっかけにAI・半導体関連が売られ、ソフトバンクグループやキオクシア、東京エレクトロンが下落した一方、任天堂やトヨタは上昇。
-- ガソリン補助金の縮小が進行中。政府は12月3日に目安価格を170円から172円に引き上げ、[10日に174円、17日に175円](https://kumanichi.com/articles/2064606)とする計画（月内で5円分）。
-- 国会の会期末は12日。与党は[食料品の消費税減税関連法案と衆院議員の定数削減法案を参院で並行審議し、会期内成立を目指す](https://news.web.nhk/newsweb/na/nd-20261203de85369)が、野党は丁寧な審議を求めている。参院の与野党は[7日に特別委員会で高市首相の出席を求めて質疑を行うことで合意](https://news.web.nhk/newsweb/na/nd-20261202de85092)した。
+- 日経平均は12月4日、7営業日ぶりに反落し、[前日比1,665円17銭安の5万9,944円73銭](https://minkabu.jp/news/4678983)で取引を終えました。OpenAIの売上高を巡る報道を受け、ソフトバンクグループやキオクシア、東京エレクトロンが下げた一方、任天堂やトヨタは上昇しました。
+- ガソリン補助の基準価格は12月3日に1リットルあたり170円から172円に引き上げられ、[10日に174円、17日に175円](https://www.nenryo-teigakuhikisage.go.jp/assets/pdf/261106_%E5%9F%BA%E6%BA%96%E4%BE%A1%E6%A0%BC%E3%81%AE%E6%AE%B5%E9%9A%8E%E7%9A%84%E3%81%AA%E5%BC%95%E4%B8%8A%E3%81%92%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E8%A3%9C%E5%8A%A9%E4%BA%8B%E6%A5%AD%E8%80%85%EF%BC%89.pdf)となる予定です。
+- 国会の会期末は12日。与党は[食料品の消費税減税関連法案と衆院議員の定数削減法案を参院で並行審議し、会期内成立を目指す](https://news.web.nhk/newsweb/na/nd-20261203de85369)一方、野党は丁寧な審議を求めています。参院の自民・立憲民主両党は[7日の消費税減税法案の質疑に高市首相が出席することで合意しました](https://www.fnn.jp/articles/-/1165069)。
 
 ### 世界
-- 主だった世界ニュースで、当日の裏が取れたものは限定的。市場に最も影響したのは下記のAI関連の動き。
+- イスラエルの野党指導者ガディ・アイゼンコット氏は6日、[新政権を組閣したと発表しました](https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu)。ネタニヤフ暫定首相の後任となるには、議会で信任を得る必要があります。
 
 ### アメリカ
-- 米Nvidiaの株価は12月4日に[約8%下落](https://www.ibtimes.com.au/nvidia-shares-fall-expected-sec-filing-delay-1879819)。四半期報告書（10-Q）の提出が期限に間に合わないとの報道に加え、ジェンスン・フアンCEOが上院で、先端AI半導体の対中不正流出をめぐり質問を受けたことも重なった。
-- 11月の米雇用統計は[非農業部門の雇用が6,000人減](https://stockanalysis.com/news/us-jobs-report-november-2026/)（市場予想は約8万6,000〜9万人増）、失業率は4.0%に低下。ただし労働市場から退出した人が増えたことが背景。時給の伸びは前年比3%と約6年ぶりの低さ。
-- 米株は[ナスダックが2.4%安](https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today)。OracleとMicrosoftも下げた。
+- 米Nvidia株は12月4日に[7.8%下落しました](https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today)。四半期報告書（10-Q）の提出遅延が取引時間中に報じられ、引け後に同社が[SECに遅延を届け出ました](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)。ジェンスン・フアンCEOは3日、[上院で先端半導体の対中流出を巡る質問](https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang)を受けています。
+- 11月の[米非農業部門雇用者数は6,000人減](https://www.bls.gov/news.release/archives/empsit_12042026.htm)（[市場予想は約9万人増](https://www.kiplinger.com/investing/economy/jobs-report-november-2026-what-to-expect)）でした。別の調査で算出する失業率は4.1%から4.0%に下がりましたが、[労働力人口も減っています](https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9)。民間部門の平均時給は前年比3.0%増と、[2021年5月以来の低い伸び](https://www.washingtonpost.com/business/2026/12/04/wage-growth-lowest-level-since-height-pandemic/)でした。
+- 米株は[ナスダック総合が約2.4%安](https://www.lmtonline.com/business/article/how-major-us-stock-indexes-fared-friday-12-4-2026-22565183.php)でした。[オラクル](https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today)と[マイクロソフト](https://finance.yahoo.com/quote/MSFT/history/)も下落しました。
 
 ### ヨーロッパ
-- ウクライナのゼレンスキー大統領はEUのフォンデアライエン委員長と電話会談。[ウクライナ支援ローンの新たな18億ユーロの供与](https://www.president.gov.ua/en/news/volodimir-zelenskij-proviv-rozmovu-z-ursuloyu-fon-der-lyayen-107649)を受け取ったと発表した。黒海の海上輸送路の確保も話題になった。
-- その他、欧州の主要市場・政治で当日確認できた大きな動きは限定的。
+- 欧州委員会は4日、ウクライナ支援ローンから[約18億ユーロを追加で支払いました](https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en)。同日、ゼレンスキー大統領とフォンデアライエン欧州委員長は電話で[黒海の海上輸送の安全確保](https://www.pravda.com.ua/eng/news/2026/12/04/8066109/)についても協議しました。
 
 ## 経済とお金の動き
 
@@ -46,17 +45,17 @@ permalink: /2026/12/07/daily-briefing/
 | 指標 | 水準 | 前日比 |
 |---|---|---|
 | 日経平均株価（12/4終値） | [59,944.73円](https://minkabu.jp/news/4678983) | <span class="chg-down">-1,665.17円（-2.70%）</span> |
-| NYダウ（12/4終値） | [50,760.79ドル](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html) | <span class="chg-down">-0.77%</span> |
-| S&P500（12/4終値） | [7,297.07](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html) | <span class="chg-down">-1.47%</span> |
-| ナスダック総合（12/4終値） | [24,186.78](https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today) | <span class="chg-down">-2.37%（-586.24）</span> |
+| NYダウ（12/4終値） | [50,760.79](https://www.lmtonline.com/business/article/how-major-us-stock-indexes-fared-friday-12-4-2026-22565183.php) | <span class="chg-down">-0.77%</span> |
+| S&P500（12/4終値） | [7,297.07](https://www.lmtonline.com/business/article/how-major-us-stock-indexes-fared-friday-12-4-2026-22565183.php) | <span class="chg-down">-1.47%</span> |
+| ナスダック総合（12/4終値） | [24,186.78](https://www.lmtonline.com/business/article/how-major-us-stock-indexes-fared-friday-12-4-2026-22565183.php) | <span class="chg-down">-2.37%（-586.24）</span> |
 | WTI原油（12/4清算値） | [83.15ドル/バレル](https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower) | <span class="chg-down">-1.21ドル（-1.43%）</span> |
-| ドル円（12/4 ECB参考レート） | [161.05円](https://api.frankfurter.app/latest?from=USD&to=JPY) | 円安水準が継続 |
+| ドル円（12/4、ECB参考レートから換算） | [161.05円](https://api.frankfurter.dev/v1/2026-12-04?from=USD&to=JPY) | <span class="chg-up">[前日](https://api.frankfurter.dev/v1/2026-12-03?from=USD&to=JPY)比+0.70円</span> |
 
-世界の株式市場はAI関連が主導する形で下落しました。原油は米国の生産が過去最高水準にあることなどを背景に、数日にわたって軟調です。
+4日は日米でAI関連株の下落が目立ちました。WTI原油は、[米国の生産が過去最高水準に達したことや在庫増](https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/04/oil-snaps-4-week-decline-supply-stay)を背景に、2営業日続落しました。
 
 ### アメリカの経済
 
-11月の雇用は6,000人減と予想外のマイナスで、9月・10月分も合計7万8,000人下方修正されました。一方で失業率は4.0%に低下しており、数字の読み方が難しい内容です。来週のFOMC（[12月8〜9日](https://ey.com/en_us/insights/strategy/macroeconomics/fomc-meeting)）を控え、雇用の弱さが利上げ判断にどう影響するか、市場の関心が集まります。
+11月の非農業部門の雇用者数は予想外に減少し、[9月・10月分も合計7万8,000人下方修正](https://www.bls.gov/news.release/archives/empsit_12042026.htm)されました。今週の[FOMC（米国時間12月8〜9日）](https://www.federalreserve.gov/newsevents/2026-December.htm)では、雇用の弱さにもかかわらず[0.25ポイントの利上げが有力視](https://www.kiplinger.com/investing/economy/jobs-report-november-2026-what-to-expect)されています。今後の利上げペースに関する説明にも注目です。
 
 ### 日本の経済
 
@@ -64,8 +63,8 @@ permalink: /2026/12/07/daily-briefing/
 
 ## 今日の注目銘柄・セクター
 
-- **Nvidia（米）**: 10-Q提出の遅れ報道と上院での質疑が重なり、約8%下落。AI半導体の代表格で、AIの収益化への見方が直撃した。
-- **Oracle（米）**: OpenAIとの大型のクラウド契約を抱えることから、[約9%下落](https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/)。
+- **Nvidia（米）**：四半期報告書の提出遅延を巡る報道などが重なり、4日は7.8%下落しました。
+- **Oracle（米）**：OpenAIと大型のクラウド契約を結んでおり、4日は[9.5%下落しました](https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today)。
 - **キオクシア・東京エレクトロン・ディスコ（日本）**: 日経平均の下落局面でAI・半導体関連として売られた。
 - **任天堂・トヨタ（日本）**: AI以外の銘柄として相対的に堅調だった。
 
@@ -81,18 +80,28 @@ permalink: /2026/12/07/daily-briefing/
 <div class="post-sources" markdown="1">
 
 **出典：**
-- [みんかぶ：日経平均 大引け 12月4日](https://minkabu.jp/news/4678983)
-- [Kiplinger：Nasdaq Drops 586 Points as Tech Stocks Sink](https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today)
-- [Yahoo Finance：Stock market today, Friday December 4](https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html)
-- [SiliconANGLE：Nvidia, OpenAI earnings revelations send tech stocks lower](https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/)
-- [IBTimes：Nvidia Stock Plunges Nearly 8%](https://www.ibtimes.com.au/nvidia-shares-fall-expected-sec-filing-delay-1879819)
-- [StockAnalysis：US economy unexpectedly loses 6K jobs in November](https://stockanalysis.com/news/us-jobs-report-november-2026/)
-- [The Star（Xinhua）：Crude futures settle lower](https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower)
-- [熊本日日新聞：ガソリン補助金の縮小開始](https://kumanichi.com/articles/2064606)
-- [NHK：国会会期末をめぐる与野党の動き（12月3日）](https://news.web.nhk/newsweb/na/nd-20261203de85369)
-- [NHK：参院与野党の国対委員長会談（12月2日）](https://news.web.nhk/newsweb/na/nd-20261202de85092)
-- [ウクライナ大統領府：ゼレンスキー氏とフォンデアライエン氏の電話会談](https://www.president.gov.ua/en/news/volodimir-zelenskij-proviv-rozmovu-z-ursuloyu-fon-der-lyayen-107649)
-- 市場データ: [frankfurter API](https://api.frankfurter.app/)（ECB参考レート、基準日12月4日）
+- [12月4日の日経平均大引け（みんかぶ）](https://minkabu.jp/news/4678983)
+- [OpenAIの売上高を巡るWSJ報道（ロイター）](https://www.streetinsider.com/Reuters/OpenAI%2Btrails%2Binternal%2Bfourth-quarter%2Brevenue%2Btargets%2C%2BWSJ%2Breports/27436410.html)
+- [11月の雇用統計（米労働統計局）](https://www.bls.gov/news.release/archives/empsit_12042026.htm)
+- [12月4日のECB参考レート換算（Frankfurter）](https://api.frankfurter.dev/v1/2026-12-04?from=USD&to=JPY)
+- [ガソリン補助の基準価格引き上げ通知（資源エネルギー庁）](https://www.nenryo-teigakuhikisage.go.jp/assets/pdf/261106_%E5%9F%BA%E6%BA%96%E4%BE%A1%E6%A0%BC%E3%81%AE%E6%AE%B5%E9%9A%8E%E7%9A%84%E3%81%AA%E5%BC%95%E4%B8%8A%E3%81%92%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E8%A3%9C%E5%8A%A9%E4%BA%8B%E6%A5%AD%E8%80%85%EF%BC%89.pdf)
+- [会期末に向けた両法案の審議（NHK）](https://news.web.nhk/newsweb/na/nd-20261203de85369)
+- [12月7日の参院特別委の質疑日程（FNN）](https://www.fnn.jp/articles/-/1165069)
+- [アイゼンコット氏による組閣発表（Axios）](https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu)
+- [12月4日のエヌビディア・オラクル株（Kiplinger）](https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today)
+- [エヌビディアの四半期報告書の提出遅延通知（SEC）](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)
+- [米上院銀行委員会でのフアン氏への質疑](https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang)
+- [米雇用統計と利上げ観測（Kiplinger）](https://www.kiplinger.com/investing/economy/jobs-report-november-2026-what-to-expect)
+- [米雇用統計と労働力人口（AP）](https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9)
+- [米平均時給の伸び（ワシントン・ポスト）](https://www.washingtonpost.com/business/2026/12/04/wage-growth-lowest-level-since-height-pandemic/)
+- [12月4日の米株価指数終値（AP／Laredo Morning Times）](https://www.lmtonline.com/business/article/how-major-us-stock-indexes-fared-friday-12-4-2026-22565183.php)
+- [マイクロソフトの日次株価（Yahoo Finance）](https://finance.yahoo.com/quote/MSFT/history/)
+- [12月4日のウクライナ支援ローン支払い（欧州委員会）](https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en)
+- [EU・ウクライナ首脳の電話会談（ウクラインスカ・プラウダ）](https://www.pravda.com.ua/eng/news/2026/12/04/8066109/)
+- [12月4日の原油先物清算値（新華社／The Star）](https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower)
+- [12月3日のECB参考レート換算（Frankfurter）](https://api.frankfurter.dev/v1/2026-12-03?from=USD&to=JPY)
+- [米原油生産と在庫・WTI相場（DTN）](https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/04/oil-snaps-4-week-decline-supply-stay)
+- [12月のFOMC日程（FRB）](https://www.federalreserve.gov/newsevents/2026-December.htm)
 
 *本記事は公開情報をもとに作成しています。*
 
