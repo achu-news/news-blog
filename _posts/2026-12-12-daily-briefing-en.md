@@ -1,51 +1,61 @@
 ---
 layout: post
 lang: en
-title: "AI Financing Fears and a Fed Hike Rattle Stocks — December 12, 2026"
+title: "AI Financing Fears Hit Global Stocks — December 12, 2026"
 date: 2026-12-12 07:32:42 +0900
-headline: "AI Financing Fears and a Fed Hike Rattle Stocks"
+headline: "AI Financing Fears Hit Global Stocks"
 permalink: /2026/12/12/daily-briefing/
 ---
 
 ## Top U.S. Stories
 
-- The Fed [raised rates by a quarter point](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html) on Dec. 9 to a 4.00%–4.25% range and signaled more hikes in 2027.
-  *Why it matters:* Higher borrowing costs hit debt-funded AI buildouts hardest, and they keep mortgage and credit-card rates elevated.
-- Nvidia-backed Nscale [paused construction of an AI data center in West Virginia](https://axios.com/2026/12/11/nvidia-financing-nscale-ai), reportedly waiting on bridge financing. AI and "neocloud" stocks tumbled.
+- The Fed [raised its target range by a quarter point to 4.00%–4.25%](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) on Dec. 9. Officials’ [projections pointed to more hikes in 2027](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm).
+  *Why it matters:* Higher rates can make debt-funded AI projects more expensive and keep household borrowing costs elevated.
+- Nvidia-backed Nscale said it would [wind down work temporarily at its West Virginia AI data center](https://www.fidelity.com/news/article/company-news/202612092023RTRSNEWSCOMBINED_KBN3XF051-OUSBS_1) while arranging project financing. [Axios reported that Nscale was waiting for a bridge loan](https://www.axios.com/2026/12/11/nvidia-financing-nscale-ai). AI and neocloud shares fell sharply on Thursday.
   *Why it matters:* It is a pause, not a cancellation, but it raised doubts about whether the AI boom can keep borrowing to build.
-- On Friday the [Nasdaq rose 1.09% while the Dow slipped 0.31%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html), a partial bounce after Thursday's selloff. The Dow and S&P 500 still ended the week down more than 3%.
-- November CPI ran at [3.7% year over year](https://journalarta.com/en/2026/12/10/fed-rate-hike-december-2026-cpi-3-7-percent/), keeping inflation firmly in focus.
-- Israel's parliament [approved a Gadi Eisenkot-led government](https://cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683), ousting Benjamin Netanyahu in favor of a fragile minority government.
-  *Why it matters:* Traders read it as a possible easing of Middle East risk, which helped push [oil to multi-month lows](https://www.oilandgas360.com/oil-falls-as-u-s-house-vote-on-iran-war-and-netanyahu-ouster-ease-supply-concerns/), though no end to hostilities has been agreed.
+- On Friday, the [Nasdaq Composite rose 1.09%, the S&P 500 added 0.28% and the Dow slipped 0.31%](https://apnews.com/article/33be69a04075b597a0b49321d8698ea1). For the week, the Dow fell 3.5% and the S&P 500 fell 3.2%.
+- November CPI ran at [3.7% year over year](https://www.bls.gov/news.release/archives/cpi_12102026.htm), keeping inflation in focus.
+- Israel's parliament [approved a minority government led by Gadi Eisenkot](https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683), who took over from Benjamin Netanyahu.
+  *Why it matters:* Traders saw a possible easing of Middle East supply risks, which helped push [WTI crude futures to their lowest level since August](https://www.axios.com/2026/12/11/oil-prices-global-energy-iran). No end to hostilities has been agreed.
 
 ## Compass Insight
 
-This week's market action looks like two forces colliding: the price of money going up and expectations for AI running ahead of the financing behind it. When the Fed keeps hiking, companies that borrow heavily to build data centers feel it first. A paused project is a small event in itself, but it landed on a crowded trade, and selling fed on itself. Falling oil is a mixed signal: good news for pump prices, but also a hint that growth worries are in the air. In the short run, watch Oracle's earnings on Dec. 14, next week's Bank of Japan and ECB decisions, and any sign of fresh financing for AI projects. Over the longer run, the question is whether AI spending can be funded when rates keep rising. This is analysis, not investment advice.
+This week's market moves reflect two concerns: higher borrowing costs and whether AI projects can secure the financing they need. The pause at Nscale sharpened the second concern. Lower crude prices can ease pressure on gasoline bills, but they can also reflect weaker demand. In the short run, watch [Oracle's earnings after the U.S. close on Dec. 14](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/), the [Bank of Japan's Dec. 17–18 meeting](https://www.boj.or.jp/mopo/mpmsche_minu/m_ref/mref250731a.pdf) and the [ECB's Dec. 17 decision](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html). Over the longer run, the question is whether AI spending can be sustained if rates stay high. This is analysis, not investment advice.
 
 ## Markets
 
-- Nasdaq closed at [23,587.96](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (+1.09%), the S&P 500 at 7,066.17 (+0.28%) and the Dow at 48,993.88 (-0.31%).
-- Japan's Nikkei [fell 2,249 points (3.76%) to 57,564.61](https://kabutan.jp/news/marketnews/?b=n202612111084) on AI-related selling. Europe's STOXX 600 [lost 0.64%](https://qncnews.com/2026/12/11/stoxx-600-ends-at-two-week-low-as-energy-and-bank-shares-weigh-on-europe/).
-- USD/JPY stood at [161.2](https://api.frankfurter.app/latest?from=USD&to=JPY) (ECB reference rate, Dec. 11). WTI traded in the high-$70s, its lowest since August; an official settlement was not confirmed.
+- [Dec. 11 closes](https://apnews.com/article/33be69a04075b597a0b49321d8698ea1): Nasdaq Composite 23,587.96 (+1.09%); S&P 500 7,066.17 (+0.28%); Dow 48,993.88 (−0.31%).
+- Japan's Nikkei [fell 2,249.43 points (3.76%) to 57,564.61](https://www.newsweekjapan.jp/articles/-/342998) on AI-related selling. The STOXX Europe 600 [fell 0.64% to 643.67](https://www.marketscreener.com/news/europe-s-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus-ce7850d9d98dff24).
+- USD/JPY was [161.20, unchanged from Dec. 10](https://api.frankfurter.dev/v1/2026-12-10..2026-12-11?from=USD&to=JPY), based on ECB reference rates. January WTI crude futures [settled at $77.20 a barrel on Dec. 11](https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/11/oil-futures-7-week-amid-middle-east), down $4.71 (5.75%), after reaching $75.68 intraday.
 
 ## Stocks in Focus
 
-- **CoreWeave and Nebius:** [Fell sharply](https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html) after the data center pause raised financing worries.
-- **Nvidia:** Fell on Thursday as investors questioned its role as financier to AI partners.
-- **European energy shares:** The [weakest sector](https://qncnews.com/2026/12/11/stoxx-600-ends-at-two-week-low-as-energy-and-bank-shares-weigh-on-europe/) as oil sank.
+- **CoreWeave and Nebius:** [Fell sharply on Thursday](https://www.nasdaq.com/articles/neocloud-sell-exposing-growing-divide-between-these-3-stocks) as the construction pause raised concerns about financing.
+- **Nvidia:** [Fell 5.5% on Thursday](https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919) as investors also weighed [its role in financing AI partners](https://www.axios.com/2026/12/11/nvidia-financing-nscale-ai).
+- **European energy shares:** The [weakest STOXX Europe 600 sector](https://www.marketscreener.com/news/europe-s-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus-ce7850d9d98dff24) on Friday as oil fell.
 
 *Not a recommendation to buy or sell any security.*
 
 <div class="post-sources" markdown="1">
 
 **Sources:**
-- [CNBC: Fed interest rate decision, December 2026](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html)
-- [CNBC: Nasdaq jumps 1% Friday](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html)
-- [Axios: Nvidia's role as AI cash daddy is in doubt](https://axios.com/2026/12/11/nvidia-financing-nscale-ai)
-- [CBC: Netanyahu ousted by Gadi Eisenkot](https://cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683)
-- [Oil & Gas 360: Oil falls on Iran war vote and Netanyahu ouster](https://www.oilandgas360.com/oil-falls-as-u-s-house-vote-on-iran-war-and-netanyahu-ouster-ease-supply-concerns/)
-- [Kabutan: Nikkei close, Dec. 11](https://kabutan.jp/news/marketnews/?b=n202612111084)
-- [Market data: frankfurter API](https://api.frankfurter.app/) / Yahoo Finance
+- [Federal Reserve: Dec. 9 FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+- [Federal Reserve: December economic and interest-rate projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)
+- [Reuters: Nscale winds down work while seeking financing](https://www.fidelity.com/news/article/company-news/202612092023RTRSNEWSCOMBINED_KBN3XF051-OUSBS_1)
+- [Axios: Nscale construction pause and Nvidia’s role in AI financing](https://www.axios.com/2026/12/11/nvidia-financing-nscale-ai)
+- [AP: Dec. 11 U.S. stock index closes and weekly changes](https://apnews.com/article/33be69a04075b597a0b49321d8698ea1)
+- [BLS: November 2026 Consumer Price Index](https://www.bls.gov/news.release/archives/cpi_12102026.htm)
+- [CBC: Israeli parliament approves Eisenkot’s minority government](https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683)
+- [Axios: WTI crude futures reach their lowest level since August](https://www.axios.com/2026/12/11/oil-prices-global-energy-iran)
+- [Oracle: Fiscal 2027 second-quarter earnings date](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/)
+- [Bank of Japan: 2026 monetary policy meeting schedule](https://www.boj.or.jp/mopo/mpmsche_minu/m_ref/mref250731a.pdf)
+- [ECB: Governing Council calendar](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html)
+- [Reuters: Dec. 11 Tokyo stock market close](https://www.newsweekjapan.jp/articles/-/342998)
+- [Reuters: Dec. 11 European stocks and sector moves](https://www.marketscreener.com/news/europe-s-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus-ce7850d9d98dff24)
+- [Frankfurter: Dec. 10–11 USD/JPY from ECB reference rates](https://api.frankfurter.dev/v1/2026-12-10..2026-12-11?from=USD&to=JPY)
+- [DTN: Dec. 11 WTI futures settlement and intraday low](https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/11/oil-futures-7-week-amid-middle-east)
+- [Nasdaq: Selloff in CoreWeave, Nebius and other neocloud stocks](https://www.nasdaq.com/articles/neocloud-sell-exposing-growing-divide-between-these-3-stocks)
+- [AP: Dec. 10 U.S. stock selloff and Nvidia shares](https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919)
 
 </div>
 
