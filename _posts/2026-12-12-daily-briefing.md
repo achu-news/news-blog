@@ -2,7 +2,7 @@
 layout: post
 lang: ja
 title: "日経平均2249円安、AI投資不安で世界株安｜12月12日のニュースとお金"
-date: 2026-12-12 07:50:00 +0900
+date: 2026-12-12 07:32:42 +0900
 categories: [ニュース, 経済]
 headline: "日経平均2249円安、AI投資不安で世界株安"
 permalink: /2026/12/12/daily-briefing/

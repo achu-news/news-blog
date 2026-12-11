@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "AI Financing Fears and a Fed Hike Rattle Stocks — December 12, 2026"
-date: 2026-12-12 07:50:00 +0900
+date: 2026-12-12 07:32:42 +0900
 headline: "AI Financing Fears and a Fed Hike Rattle Stocks"
 permalink: /2026/12/12/daily-briefing/
 ---
