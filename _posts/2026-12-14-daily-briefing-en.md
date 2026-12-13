@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "AI Funding Fears Rattle Markets as Fed Hikes and Inflation Stays High — December 14, 2026"
-date: 2026-12-14 07:46:00 +0900
+date: 2026-12-14 07:30:00 +0900
 headline: "AI Funding Fears Rattle Markets as Fed Hikes and Inflation Stays High"
 permalink: /2026/12/14/daily-briefing/
 ---

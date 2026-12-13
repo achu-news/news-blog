@@ -2,7 +2,7 @@
 layout: post
 lang: ja
 title: "AI投資懸念で日経平均2,249円安、57,564円に急反落｜12月14日のニュースとお金"
-date: 2026-12-14 07:45:00 +0900
+date: 2026-12-14 07:30:00 +0900
 categories: [ニュース, 経済]
 headline: "AI投資懸念で日経平均2,249円安、57,564円に急反落"
 permalink: /2026/12/14/daily-briefing/
