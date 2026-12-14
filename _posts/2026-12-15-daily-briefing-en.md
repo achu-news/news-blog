@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "Oil Hits Lowest Since August as Netanyahu Is Ousted — December 15, 2026"
-date: 2026-12-15 07:50:00 +0900
+date: 2026-12-15 07:38:00 +0900
 headline: "Oil Hits Lowest Since August as Netanyahu Is Ousted"
 permalink: /2026/12/15/daily-briefing/
 ---
