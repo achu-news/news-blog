@@ -1,93 +1,106 @@
 ---
 layout: post
 lang: ja
-title: "原油が8月以来の安値、イスラエルでネタニヤフ政権が退陣｜12月15日のニュースとお金"
+title: "原油は8月以来の安値圏、イスラエル政権交代と米下院決議に市場が反応｜12月15日のニュースとお金"
 date: 2026-12-15 07:38:00 +0900
 categories: [ニュース, 経済]
-headline: "原油が8月以来の安値、イスラエルでネタニヤフ政権が退陣"
+headline: "原油は8月以来の安値圏、イスラエル政権交代と米下院決議に市場が反応"
 permalink: /2026/12/15/daily-briefing/
 ---
 
 ## 今日のポイント
 
-先週は「AI関連株の急落」と「原油の急落」が市場を揺らしました。原油はイスラエルの政権交代と米下院の動きで和平への期待が高まり、8月以来の安値をつけました。一方で、米国は利上げを続ける姿勢で、日本も今週の日銀会合で利上げが取りざたされています。「原油は下がったが、金利は上がる」というねじれが、今週のテーマです。
+先週はAI関連株と原油の急落が市場を揺らしました。原油は、イスラエルの政権交代や米下院の決議を受けて中東の緊張が和らぐとの見方もあり、11日に8月以来の安値をつけました。14日は小幅に上がりましたが、安値圏にとどまっています。一方、米FRBは追加利上げを示唆し、日本でも今週の日銀会合で利上げが取りざたされています。
 
 ## 今日の羅針盤（Compass Insight）
 
-原油安は、ガソリン代や電気・ガス代、輸入品の値段を押し下げる方向に働くので、家計にはひと息つける材料です。ただし、市場が織り込んでいるのは「和平が実現した」ことではなく「和平が近づくかもしれない」という期待です。期待で動いた値段は、期待がはがれれば元に戻ることもあります。
+原油安が続けば、ガソリン代や電気・ガス代などの負担が和らぐ可能性があります。ただし、原油相場が反映しているのは中東の緊張が緩和するとの期待で、和平が実現したわけではありません。情勢が変われば、原油価格が再び上がる可能性もあります。
 
-もうひとつの流れは金利です。米国は[先週9日に0.25%の利上げ](https://www.timesfreepress.com/news/2026/dec/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/)をして追加利上げも示唆しており、日本でも[日銀が今月1.5%程度への利上げを政府に伝えた](https://www.kanaloco.jp/news/social/article-1326519.html)と報じられています。金利が上がると、変動型の住宅ローンの返済や、成長期待で買われてきたAI関連株には逆風になりえます。
+もうひとつの流れは金利です。FRBは[先週9日に0.25ポイント利上げ](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)し、[参加者の金利見通し](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)は追加利上げを示唆しています。日本でも[日銀が今月1.5%程度への利上げ方針を政府に伝えた](https://news.livedoor.com/article/detail/32992578/)と報じられています。金利が上がると、変動型住宅ローンの返済負担が増えたり、成長期待で買われてきたAI関連株の重荷になったりする可能性があります。
 
-短期では、17〜18日の日銀会合の結果と、会合後の円相場の反応に注目です。中長期では、原油安でインフレ圧力が和らぐのか、それとも金利上昇のほうが株価に重くのしかかるのかが焦点になりそうです。
+短期では、[17〜18日の日銀会合](https://www.boj.or.jp/mopo/mpmsche_minu/m_ref/mref250731a.pdf)の結果と、会合後の円相場の反応に注目です。中長期では、原油安でインフレ圧力が和らぐのか、金利上昇が株価の重荷になるのかが焦点になりそうです。
 
 ## 今日のニュース
 
 ### 日本
-- 14日の東京株式市場で日経平均は[1,118円高の5万8,683円](https://www.media-ir.com/news/?p=191363)と大きく反発。前週末の米国で半導体株が戻したことや原油安が追い風になった一方、日米とも銀行株は金融引き締めへの警戒で下落した。
-- 国会は会期末の12日を控え、自民・維新両党が[会期を23日まで11日間延長するよう申し入れた](https://news.web.nhk/newsweb/na/nd-20261211de89975)。食料品の消費税減税関連法案と、衆院の定数削減法案を成立させるねらい。参院の特別委員会では減税法案が[1票差で否決された](https://www.jcp.or.jp/akahata/aik26/2026-12-12/2026121201_01_0.php)と報じられている（赤旗の報道。12日以降の本会議の結果は未確認）。
-- 日銀は17〜18日に金融政策決定会合を開く。[共同通信の報道](https://www.kanaloco.jp/news/social/article-1326519.html)によると、政策金利を1.25%程度から1.5%程度に引き上げる方針を政府に伝えたが、市場の状況を見て最終判断するという。
+- 14日の東京株式市場で日経平均は[1,118円95銭高の5万8,683円56銭](https://www.newsweekjapan.jp/articles/-/343195)と大きく反発しました。前週末の米半導体株の反発と原油安が追い風となった一方、東京の銀行株は軟調でした。
+- 食料品の消費税減税法案は[11日の参院特別委員会で1票差で否決](https://news.tv-asahi.co.jp/news_politics/articles/000554958.html)されましたが、[14日の参院本会議で可決・成立](https://www.fnn.jp/articles/FNN/1170997)しました。2027年4月から2年間、食料品の税率は8%から1%になります。[国会の会期は23日まで延長](https://news.tv-asahi.co.jp/news_politics/articles/000554658.html)され、与党は衆院の定数削減法案の成立も目指しています。
+- 日銀は17〜18日に金融政策決定会合を開きます。共同通信によると、政策金利を1.25%程度から1.5%程度に引き上げる方針を政府に伝えたものの、市場の状況などを見て最終判断するということです。
 
 ### 世界
-- イスラエルでは10日、[元軍参謀総長のガディ・アイゼンコット氏がネタニヤフ氏に代わり首相に就任](https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm)した。議会の信任投票は[賛成58・反対50](https://ynetnews.com/article/sy9fswug7e)で、過半数に届かない少数与党政権となる。
-- 米下院がイラン戦争に歯止めをかける決議を僅差で支持し、政権交代と合わせて[原油が下落した](https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html)。アナリストは「和平そのものではなく、和平の可能性を織り込んだ動き」と見ている。
+- イスラエルでは10日、元軍参謀総長のガディ・アイゼンコット氏がネタニヤフ氏に代わり[首相に就任しました](https://www.investing.com/news/world-news/israeli-parliament-to-vote-on-new-government-pushing-netanyahu-from-office-5078155)。議会の信任投票は賛成58、反対50で、新政権の与党は議会で過半数を持ちません。
+- 米下院は10日、議会の承認がない限り米軍の対イラン戦闘への関与を終わらせるよう求める[決議を僅差で可決しました](https://clerk.house.gov/Votes/2026354)。ロイターによると、米下院の決議やイスラエルの政権交代を受けた緊張緩和への期待に、在庫増や米景気減速への懸念も重なり、[11日の原油先物は下落しました](https://www.dawn.com/news/2050740/oil-falls-on-us-house-vote-to-curb-iran-war-netanyahu-departure)。
 
 ### アメリカ
-- 米連邦準備制度理事会（FRB）は9日、[政策金利を0.25%引き上げて4.00〜4.25%に](https://www.centralbanking.com/node/7978186)した。ウォーシュ議長のもとで、年内最後の会合。先物市場では次回1月も追加利上げの確率が約3分の2とみられている。
-- 10日にはAI関連株が急落し、S&P500は[1日で約2.9%下落](https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong)した。エヌビディアの開示で「一部のAI提携先が資金面で苦しくなる可能性」が意識されたと伝えられる。11日は反発した。
+- 米連邦準備制度理事会（FRB）はウォーシュ議長のもと、年内最後となる9日の会合で政策金利を0.25ポイント引き上げて4.00〜4.25%にしました。[同日の米金利先物](https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1)では、次回1月会合で0.25ポイントの追加利上げがある確率は約7割でした。
+- 10日はAI関連株が売られ、S&P500は[約2.9%下落](https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8)しました。エヌビディアは[四半期報告書](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)で提携先の資金調達の遅れなどを報告しており、同社が出資するエヌスケールの[データセンター建設一時停止](https://www.axios.com/2026/12/12/nvidia-financing-nscale-ai)も懸念を強めました。S&P500は11日に反発したものの、14日には再び下落しました。
 
 ### ヨーロッパ
-- 先週のAI関連株の急落は、アジアに続いて[欧州株にも波及した](https://live.euronext.com/en/financial-news/us-futures-bounce-ai-selloff-knocks-asia-and-europe)。今朝の検索では、欧州独自の大きな新規ニュースの裏づけは取れなかったため、主だった動きは限定的としておく。
+- 先週のAI関連株の下落は、アジアに続いて[欧州株にも波及](https://apnews.com/article/c7c4583ff8491399ed73805531756146)しました。14日は[欧州の主要株価指数で高安が分かれました](https://apnews.com/article/12f8d875dd55c856d37575647ac9437c)。
 
 ## 経済とお金の動き
 
 ### 世界の経済と原油・相場
 
-| 指標 | 水準 | 前日比 |
+| 指標 | 12月14日の終値・清算値 | 前営業日比 |
 |---|---|---|
-| ダウ平均（米・11日終値） | 48,993.88ドル | <span class="chg-down">-154.71ドル（-0.31%）</span> |
-| S&P500（米・11日終値） | 7,066.17 | <span class="chg-up">+19.60（+0.28%）</span> |
-| ナスダック総合（米・11日終値） | 23,587.96 | <span class="chg-up">+253.62（+1.09%）</span> |
-| WTI原油（11日終値） | 77.20ドル/バレル | <span class="chg-down">-4.71ドル（-5.8%）</span> |
-| ブレント原油（11日終値） | 84.77ドル/バレル | <span class="chg-down">-5.41ドル（-6%）</span> |
+| ダウ平均 | [48,499.55](https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e) | <span class="chg-down">-494.33（-1.01%）</span> |
+| S&P500 | [6,984.58](https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e) | <span class="chg-down">-81.59（-1.15%）</span> |
+| ナスダック総合 | [23,308.75](https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e) | <span class="chg-down">-279.21（-1.18%）</span> |
+| WTI原油（1月限） | [77.52ドル/バレル](https://au.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-4831677) | <span class="chg-up">+0.32ドル（+0.41%）</span> |
+| ブレント原油（2月限） | [84.78ドル/バレル](https://au.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-4831677) | <span class="chg-up">+0.01ドル（+0.01%）</span> |
 
-米国株は先週、AI関連株の急落で[S&P500が週間で約3.2%下落](https://easternherald.com/market/sp-500-today-december-12-2026/)しました。11日は半導体株が戻して反発しましたが、週間では3指数とも下落でした。原油は11日にWTIが[8月以来の安値](https://longbridge.com/news/308533802)で引け、2週連続の下落となる見通しです。
+米国株は11日に半導体株が持ち直し、S&P500とナスダック総合は反発しましたが、[週間では主要3指数とも下落し、S&P500は約3.2%安](https://apnews.com/article/33be69a04075b597a0b49321d8698ea1)でした。原油は11日にWTIが77.20ドル、ブレントが84.77ドルで[清算](https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/11/oil-futures-7-week-amid-middle-east)され、8月以来の安値をつけました。前週末と比べると両銘柄とも約7%下落しました。
 
 ### アメリカの経済
-FRBの利上げは「物価を抑える」ための引き締めですが、AI関連株のように将来の利益に期待して買われてきた銘柄には重荷になります。原油安は物価の押し下げ要因なので、次回1月会合で追加利上げが本当にあるのか、今後の指標が焦点です。
+インフレを抑えるための利上げは、将来の利益への期待で買われてきたAI関連株の重荷になりえます。原油安は物価の押し下げ要因なので、次回1月の会合で追加利上げがあるかを見極めるうえで、今後の指標が焦点です。
 
 ### 日本の経済
-14日の日経平均は5万8,683円（[+1,118.95円、+1.94%](https://www.nikkei.com/article/DGXZQOFL132IB0T11C26A2000000/)）。ただし売買代金は8カ月ぶりの低水準で、日経は「AI投資の持続性への警戒」を指摘しています。為替は、欧州中央銀行（ECB）の14日基準で[1ドル=161.87円](https://api.frankfurter.app/latest?from=USD&to=JPY)です。日銀が利上げしても、その後の姿勢次第では円安が進みうるという見方もあります。
+14日の日経平均は5万8,683円56銭（+1,118.95円、+1.94%）でしたが、東証プライムの[売買代金は約8カ月ぶりの低水準](https://www.nikkei.com/article/DGXZQOFL132IB0T11C26A2000000/)でした。日経はAI投資の持続性への警戒を指摘しています。為替は、ECBの14日の参考レートから換算して[1ドル＝161.87円](https://api.frankfurter.dev/v1/2026-12-14?from=USD&to=JPY)でした。利上げがすでに市場に織り込まれているとの見方もあり、[円相場は日銀が今後の利上げについて何を示すか](https://www.mufgresearch.com/fx/fx-daily-snapshot-14-december-2026/)にも左右されそうです。
 
 ## 今日の注目銘柄・セクター
 
-- **半導体関連**：10日に急落した半導体株は、11日に指数が約4.2%上昇したと報じられています（前日は4.7%下落）。AI投資の資金面への不安と、それでも続く需要期待の間で大きく揺れています。
-- **航空・エネルギー関連**：原油安は燃料費を下げるため、航空会社には追い風との指摘がありました。逆に産油関連は、原油価格の下落が逆風になります。
-- **銀行株**：14日は日米とも[金融引き締めへの警戒から下落](https://www.yayafa.com/2957362/)。利上げは貸出金利の上昇につながる一方、市場の受け止めは単純ではありません。
+- **半導体関連**：[フィラデルフィア半導体株指数](https://finance.yahoo.com/quote/%5ESOX/history/)は10日に4.7%下げた後、11日に4.2%反発しました。AI投資の資金調達への不安と半導体需要への期待の間で、値動きが大きくなっています。
+- **航空・エネルギー関連**：11日の米市場では、[原油安による燃料費の負担軽減を見込んで航空株が上昇](https://apnews.com/article/c7c4583ff8491399ed73805531756146)しました。一方、原油価格の下落は産油企業には逆風です。
+- **銀行株**：14日は東京で銀行株が軟調でした。[米国でも銀行株が下落](https://apnews.com/article/12f8d875dd55c856d37575647ac9437c)し、金利上昇による景気減速が警戒されました。
 
 *※特定銘柄の売買を推奨するものではありません。投資判断はご自身の責任で。*
 
 ## まとめ：注目の3つ
 
-1. **原油は8月以来の安値**：和平への期待が先行。期待が外れれば戻るリスクもあります。
+1. **原油は8月以来の安値圏**：14日は小幅に上昇。中東情勢や需給の見通しが引き続き注目されます。
 2. **金利は上昇方向**：米国は9日に利上げ、日銀は17〜18日の会合で利上げが取りざたされています。
-3. **AI関連株の不安定さ**：急落と反発を繰り返しており、今週も値動きが荒くなりそうです。
+3. **値動きの大きいAI関連株**：先週は急落の翌日に反発。今週も資金調達の動きに注目です。
 
 ---
 <div class="post-sources" markdown="1">
 
 **出典：**
-- [日本経済新聞：東証大引け 日経平均は反発](https://www.nikkei.com/article/DGXZQOFL132IB0T11C26A2000000/)
-- [株式市場：日経平均は1118円高と大幅反発（media-ir）](https://www.media-ir.com/news/?p=191363)
-- [東京株式市場（YAYAFA）](https://www.yayafa.com/2957362/)
-- [NHK：国会の会期延長の申し入れ](https://news.web.nhk/newsweb/na/nd-20261211de89975)
-- [しんぶん赤旗：参院特別委の採決](https://www.jcp.or.jp/akahata/aik26/2026-12-12/2026121201_01_0.php)
-- [神奈川新聞：日銀、1.5%に今月利上げへ（共同通信）](https://www.kanaloco.jp/news/social/article-1326519.html)
-- [CNBC：原油下落（11日）](https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html)
-- [Longbridge：原油の終値](https://longbridge.com/news/308533802)
-- [Al Jazeera：アイゼンコット氏が首相に](https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm)
-- [Central Banking：FRBが0.25%利上げ](https://www.centralbanking.com/node/7978186)
-- [Eastern Herald：米株の終値](https://easternherald.com/market/sp-500-today-december-12-2026/)
-- 市場データ: [frankfurter API](https://api.frankfurter.app/)
+- [ロイター：12月14日の原油先物清算値](https://au.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-4831677)
+- [DTN：12月11日の原油先物清算値](https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/11/oil-futures-7-week-amid-middle-east)
+- [ロイター：12月11日の原油安の背景（Dawn掲載）](https://www.dawn.com/news/2050740/oil-falls-on-us-house-vote-to-curb-iran-war-netanyahu-departure)
+- [米下院：対イラン決議の採決結果（12月10日）](https://clerk.house.gov/Votes/2026354)
+- [ロイター：イスラエルの新政権発足](https://www.investing.com/news/world-news/israeli-parliament-to-vote-on-new-government-pushing-netanyahu-from-office-5078155)
+- [FNN：食料品の消費税減税法が成立](https://www.fnn.jp/articles/FNN/1170997)
+- [テレビ朝日：参院特別委の採決と本会議の日程](https://news.tv-asahi.co.jp/news_politics/articles/000554958.html)
+- [テレビ朝日：参院特別委での否決と会期延長](https://news.tv-asahi.co.jp/news_politics/articles/000554658.html)
+- [ロイター：12月14日の東京株式市場](https://www.newsweekjapan.jp/articles/-/343195)
+- [日本経済新聞：東証大引けと売買代金](https://www.nikkei.com/article/DGXZQOFL132IB0T11C26A2000000/)
+- [FRB：12月9日のFOMC声明](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+- [FRB：12月9日の経済・金利見通し](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)
+- [ロイター：12月9日のFOMCと金利先物](https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1)
+- [日本銀行：2026年の金融政策決定会合日程](https://www.boj.or.jp/mopo/mpmsche_minu/m_ref/mref250731a.pdf)
+- [共同通信：日銀の12月利上げ観測](https://news.livedoor.com/article/detail/32992578/)
+- [AP：12月10日の米主要株価指数](https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8)
+- [AP：12月11日の米主要株価指数と週間騰落率](https://apnews.com/article/33be69a04075b597a0b49321d8698ea1)
+- [AP：12月14日の米主要株価指数](https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e)
+- [AP：12月14日の米国・欧州市場](https://apnews.com/article/12f8d875dd55c856d37575647ac9437c)
+- [AP：12月11日の米国・欧州市場と航空株](https://apnews.com/article/c7c4583ff8491399ed73805531756146)
+- [米SEC：エヌビディアの四半期報告書](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [Axios：AI投資の資金調達と12月10日のハイテク株下落](https://www.axios.com/2026/12/12/nvidia-financing-nscale-ai)
+- [Yahoo Finance：フィラデルフィア半導体株指数の時系列](https://finance.yahoo.com/quote/%5ESOX/history/)
+- [Frankfurter：12月14日のドル円参考値](https://api.frankfurter.dev/v1/2026-12-14?from=USD&to=JPY)
+- [MUFG：12月14日の為替と日銀会合の見通し](https://www.mufgresearch.com/fx/fx-daily-snapshot-14-december-2026/)
 
 *本記事は公開情報をもとに作成しています。*
 

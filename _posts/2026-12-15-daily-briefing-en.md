@@ -1,48 +1,58 @@
 ---
 layout: post
 lang: en
-title: "Oil Hits Lowest Since August as Netanyahu Is Ousted — December 15, 2026"
+title: "Oil Holds Near Four-Month Lows — December 15, 2026"
 date: 2026-12-15 07:38:00 +0900
-headline: "Oil Hits Lowest Since August as Netanyahu Is Ousted"
+headline: "Oil Holds Near Four-Month Lows"
 permalink: /2026/12/15/daily-briefing/
 ---
 
 ## Top U.S. Stories
 
-- **Oil sinks on Iran-war and Israel news.** WTI settled at [$77.20 a barrel on Friday, down 5.8%](https://longbridge.com/news/308533802), its lowest close since August, after the House backed a resolution to curb the Iran war and Israel's government changed hands. *Why it matters:* Cheaper crude eases pressure on gasoline prices and inflation, though analysts say markets are pricing the possibility of peace, [not peace itself](https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html).
-- **Fed hikes again.** The Federal Reserve [raised rates by a quarter point to 4%–4.25%](https://www.centralbanking.com/node/7978186) on Dec. 9 under Chair Kevin Warsh and signaled more increases. *Why it matters:* Higher rates raise borrowing costs and weigh on richly valued tech stocks; futures [put roughly two-thirds odds on another hike in January](https://www.timesfreepress.com/news/2026/dec/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/).
-- **AI selloff, then a bounce.** The S&P 500 [fell about 2.9% on Thursday](https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong) on doubts about AI financing, then rose 0.3% on Friday. *Why it matters:* Tech has driven the market, so swings in AI sentiment move retirement accounts too.
-- **Israel's government changes.** Gadi Eisenkot was [sworn in as prime minister](https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm) after a 58–50 Knesset vote, leading a minority government.
+- **Oil holds near four-month lows.** On Monday, January WTI edged up to [$77.52 a barrel](https://au.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-4831677), after settling at [$77.20 on Friday, down 5.8%](https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/11/oil-futures-7-week-amid-middle-east). The [U.S. House narrowly passed a resolution on Thursday](https://clerk.house.gov/Votes/2026354) to end U.S. involvement in hostilities with Iran without congressional authorization. Together with the change of government in Israel, that [raised hopes of easing tensions](https://www.dawn.com/news/2050740/oil-falls-on-us-house-vote-to-curb-iran-war-netanyahu-departure); rising inventories and concerns about U.S. growth also weighed on prices Friday. *Why it matters:* Lower crude can ease pressure on fuel costs if prices stay down.
+- **Fed hikes again.** The Federal Reserve [raised its target range by a quarter percentage point to 4.00%–4.25%](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) on Dec. 9 under Chair Kevin Warsh, and officials' [projections pointed to further hikes](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm). *Why it matters:* Higher rates can raise borrowing costs and weigh on richly valued tech stocks. [On Dec. 9, rate futures put roughly 70% odds on another quarter-point hike in January](https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1).
+- **U.S. stocks slide again.** The S&P 500 [fell about 2.9% on Thursday](https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8) amid [doubts about AI financing](https://www.axios.com/2026/12/12/nvidia-financing-nscale-ai), then rose 0.3% on Friday before [falling 1.15% on Monday](https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e). *Why it matters:* Tech stocks have a large weight in broad U.S. indexes, so swings can affect retirement savers who hold index funds.
+- **Israel's government changes.** Gadi Eisenkot was [sworn in as prime minister](https://www.investing.com/news/world-news/israeli-parliament-to-vote-on-new-government-pushing-netanyahu-from-office-5078155) after a 58–50 Knesset vote, leading a minority government.
 
 ## Compass Insight
 
-Friday's rebound was helped by falling oil, but the bigger story is the tug-of-war between cooling energy prices and rising interest rates. Lower crude helps household budgets and eases inflation worries, yet the Fed is still tightening, which is a headwind for high-growth stocks. In the short term, watch the Bank of Japan's Dec. 17–18 meeting and how the yen reacts. Over the longer run, the question is whether falling oil lets the Fed slow down, or whether AI-related stocks keep swinging on funding worries. This is analysis, not investment advice.
+Falling oil helped Friday's partial rebound, but the bigger story is the pull between lower energy prices and higher interest rates. Cheaper crude can ease household costs, yet the Fed is still tightening, which can weigh on high-growth stocks. In the short term, watch the [Bank of Japan's Dec. 17–18 meeting](https://www.boj.or.jp/mopo/mpmsche_minu/m_ref/mref250731a.pdf) and how the yen reacts. Over the longer run, watch whether cheaper energy eases inflation enough to affect the Fed's decisions, and whether AI companies can keep funding their expansion. This is analysis, not investment advice.
 
 ## Markets
 
-- Friday close: S&P 500 [7,066.17 (+0.28%)](https://easternherald.com/market/sp-500-today-december-12-2026/); Dow 48,993.88 (-0.31%); Nasdaq 23,587.96 (+1.09%). The S&P 500 fell about 3.2% on the week.
-- Brent settled at about $84.77, down 6%.
-- Japan's Nikkei 225 [rebounded 1,118.95 points to 58,683.56 (+1.94%)](https://www.nikkei.com/article/DGXZQOFL132IB0T11C26A2000000/) on Monday.
-- The dollar was at [¥161.87](https://api.frankfurter.app/latest?from=USD&to=JPY) (ECB reference rate, Dec. 14).
+- [Monday's U.S. close](https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e): S&P 500 6,984.58 (−1.15%); Dow 48,499.55 (−1.01%); Nasdaq Composite 23,308.75 (−1.18%). The S&P 500 [fell about 3.2% last week](https://apnews.com/article/33be69a04075b597a0b49321d8698ea1).
+- February Brent crude [settled at $84.78 a barrel on Monday](https://au.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-4831677), up $0.01 from Friday.
+- Japan's Nikkei 225 [rebounded 1,118.95 points to 58,683.56 (+1.94%)](https://www.newsweekjapan.jp/articles/-/343195) on Monday. Japan also [enacted a temporary food consumption tax cut](https://www.nippon.com/en/articles/-/58900), from 8% to 1% for two years starting in April 2027.
+- The dollar was at [¥161.87](https://api.frankfurter.dev/v1/2026-12-14?from=USD&to=JPY) on Dec. 14, derived from ECB reference rates.
 
 ## Stocks in Focus
 
-- **Semiconductors:** Chip stocks rebounded on Friday after a sharp drop on Thursday, whipsawed by AI-financing worries.
-- **Airlines:** Cheaper fuel is a tailwind, while oil producers face pressure.
+- **Semiconductors:** The [PHLX Semiconductor Index](https://finance.yahoo.com/quote/%5ESOX/history/) rebounded 4.2% on Friday after a 4.7% drop on Thursday, as investors weighed uncertainty about AI financing against demand for chips.
+- **Airlines:** [U.S. airline shares gained on Friday](https://apnews.com/article/c7c4583ff8491399ed73805531756146) on hopes for cheaper fuel. Lower oil prices can put pressure on producers.
 
 *Not a recommendation to buy or sell any security.*
 
 <div class="post-sources" markdown="1">
 
 **Sources:**
-- [Longbridge: oil settlement](https://longbridge.com/news/308533802)
-- [CNBC: oil falls (Dec. 11)](https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html)
-- [Central Banking: Fed hikes 25bp](https://www.centralbanking.com/node/7978186)
-- [Times Free Press: Fed signals more hikes](https://www.timesfreepress.com/news/2026/dec/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/)
-- [Al Jazeera: Eisenkot becomes prime minister](https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm)
-- [Eastern Herald: S&P 500 close](https://easternherald.com/market/sp-500-today-december-12-2026/)
-- [Nikkei: Tokyo close](https://www.nikkei.com/article/DGXZQOFL132IB0T11C26A2000000/)
-- Market data: [frankfurter API](https://api.frankfurter.app/)
+- [Reuters: Crude futures settlement, December 14](https://au.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-4831677)
+- [DTN: Crude futures settlement, December 11](https://www.dtnpf.com/agriculture/web/AG/news/world-policy/article/2026/12/11/oil-futures-7-week-amid-middle-east)
+- [Reuters via Dawn: What drove oil lower on December 11](https://www.dawn.com/news/2050740/oil-falls-on-us-house-vote-to-curb-iran-war-netanyahu-departure)
+- [U.S. House: Iran war powers resolution vote, December 10](https://clerk.house.gov/Votes/2026354)
+- [Reuters: Gadi Eisenkot takes office in Israel](https://www.investing.com/news/world-news/israeli-parliament-to-vote-on-new-government-pushing-netanyahu-from-office-5078155)
+- [Jiji Press: Japan enacts its first consumption tax cut](https://www.nippon.com/en/articles/-/58900)
+- [Reuters: Tokyo stock market, December 14](https://www.newsweekjapan.jp/articles/-/343195)
+- [Federal Reserve: FOMC statement, December 9](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+- [Federal Reserve: Economic projections, December 9](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)
+- [Reuters: December 9 decision and rate futures](https://www.fidelity.com/news/article/us-economy/202612091429RTRSNEWSCOMBINED_KBN3XE2H6-OUSTP_1)
+- [Bank of Japan: 2026 monetary policy meeting schedule](https://www.boj.or.jp/mopo/mpmsche_minu/m_ref/mref250731a.pdf)
+- [AP: U.S. stock indexes, December 10](https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8)
+- [AP: U.S. stock indexes, December 11 and weekly returns](https://apnews.com/article/33be69a04075b597a0b49321d8698ea1)
+- [AP: U.S. stock indexes, December 14](https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e)
+- [AP: U.S. and European markets and airline shares, December 11](https://apnews.com/article/c7c4583ff8491399ed73805531756146)
+- [Axios: AI financing and the December 10 tech selloff](https://www.axios.com/2026/12/12/nvidia-financing-nscale-ai)
+- [Yahoo Finance: PHLX Semiconductor Index history](https://finance.yahoo.com/quote/%5ESOX/history/)
+- [Frankfurter: USD/JPY reference rate for December 14](https://api.frankfurter.dev/v1/2026-12-14?from=USD&to=JPY)
 
 </div>
 
