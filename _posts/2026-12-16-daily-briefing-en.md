@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "Dow sheds 786 points as AI worries and rate-hike bets hit stocks — December 16, 2026"
-date: 2026-12-16 07:45:00 +0900
+date: 2026-12-16 07:37:00 +0900
 headline: "Dow sheds 786 points as AI worries and rate-hike bets hit stocks"
 permalink: /2026/12/16/daily-briefing/
 ---
