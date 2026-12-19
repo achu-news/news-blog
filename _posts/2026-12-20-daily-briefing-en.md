@@ -1,35 +1,35 @@
 ---
 layout: post
 lang: en
-title: "Bank of Japan Hikes Rates to 1.5% as Wall Street Rallies on AI Chips — December 20, 2026"
+title: "BOJ Lifts Rates to 1.5% in Third Hike of 2026 — December 20, 2026"
 date: 2026-12-20 08:45:00 +0900
-headline: "Bank of Japan Hikes Rates to 1.5% as Wall Street Rallies on AI Chips"
+headline: "BOJ Lifts Rates to 1.5% in Third Hike of 2026"
 permalink: /2026/12/20/daily-briefing/
 ---
 
 ## Top U.S. Stories
 
-- **Wall Street posted its best three-day run since April 2025.** The S&P 500 rose [1.46% on Friday to 7,301.33](https://gsmglobalnews.com/article/d20261219-sub13704-stocks1.html), up 5.9% over three sessions.
-  *Why it matters:* The rally erased a rough stretch, but markets remain jumpy and a single week does not make a trend.
-- **The S&P 500 gained [3.3% for the week](https://thebostonreport.com/2026/12/19/sp-500-gains-3-3-for-the-week-after-its-best-three-days-since-april-2025/)**, and the Nasdaq rose about [5.5%](https://stockcircle.com/feed/stocks-just-pulled-off-their-best-3-day-rally-since-april-2025-flipping-a-8df6b154). The week before, the S&P 500 had [fallen 3.16%](https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/).
-- **Chip stocks led the rebound.** Nvidia had hit a [52-week low](https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/) earlier in December, while Broadcom jumped nearly 9% after strong earnings and guidance.
+- **The S&P 500 posted its strongest three-day gain since April 2025.** The index rose [1.46% on Friday to 7,301.33](https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/), up [5.9% over three sessions](https://pro.thestreet.com/stock-market-today/2026-12-18).
+  *Why it matters:* The rally reversed the week’s early losses, but one strong week does not establish a trend.
+- **The S&P 500 gained [3.3% for the week, and the Nasdaq Composite rose about 5.5%](https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/)**. The week before, the S&P 500 had [fallen 3.16%](https://doubleline.com/wp-content/uploads/December-2026-Week-2.pdf).
+- **Chip stocks helped drive the rebound.** Nvidia recovered after hitting a [19-month low on Dec. 15](https://www.axios.com/2026/12/16/jensen-huang-howard-lutnick). The previous Friday, Broadcom had [jumped nearly 9% after strong earnings and guidance](https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done).
   *Why it matters:* AI-related shares drive much of the index, so swings in a few big chip names move retirement accounts and index funds.
-- **Abroad, the Bank of Japan raised its policy rate** from 1.25% to [1.5%](https://www.oanda.jp/lab-education/market_news/boj-dec-2026-review/) in a 7–2 vote, its third hike this year. The dollar-yen rate stayed near [161](https://api.frankfurter.app/latest?from=USD&to=JPY).
+- **The Bank of Japan raised its policy rate** from 1.25% to [around 1.5% in a 7–2 vote](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf), its [third hike this year](https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c). The dollar was around [161 yen on Dec. 18](https://api.frankfurter.dev/v1/2026-12-18?from=USD&to=JPY).
 
 ## Compass Insight
 
-Friday's rally looks strong, but context matters: it followed a sharp sell-off, so part of the move is a rebound from stretched lows. The Bank of Japan's hike was widely expected, and stocks barely flinched. For U.S. investors, the points to watch are the yen (still weak near 161 per dollar, which affects import prices and global exporters) and whether AI-chip enthusiasm holds when the next earnings reports arrive. Over the longer term, steady rate increases in Japan and a more cautious tone toward AI spending could mean more volatility, not less. Diversification and patience matter more than chasing a single week's move.
+Friday’s rally followed a sharp sell-off earlier in the week. The Bank of Japan’s hike was widely expected, and Japanese stocks remained higher after the announcement. For U.S. investors, two things to watch are the still-weak yen and whether chip stocks can hold their gains through the next round of earnings. Further rate increases in Japan and uncertainty about AI spending could mean more volatility. Diversification and patience matter more than chasing a single week’s move.
 
 ## Markets
 
-- **Nikkei 225:** [60,482.35](https://kabutan.jp/news/marketnews/?b=n202612181075), up 1.20%, back above 60,000 for the first time since Dec. 8.
-- **S&P 500:** [7,301.33](https://gsmglobalnews.com/article/d20261219-sub13704-stocks1.html). **Dow:** [49,574.63](https://wallstfeed.com/week-in-review-correction-to-weekly-gain-chip-stocks-rebound-central-banks-raise-rates/). **Nasdaq:** [24,888.18](https://wallstfeed.com/week-in-review-correction-to-weekly-gain-chip-stocks-rebound-central-banks-raise-rates/).
-- **USD/JPY:** [161.5](https://api.frankfurter.app/latest?from=USD&to=JPY) (reference rate, Dec. 18). **WTI crude:** about $81.25 a barrel on Dec. 18 per Yahoo Finance, up from roughly $77.52 on Dec. 14.
+- **Nikkei 225:** [60,482.35 on Friday, Dec. 18](https://s.kabutan.jp/news/n202612181075/), up 1.20%, back above 60,000 for the first time since Dec. 8.
+- **U.S. closes on Dec. 18:** [S&P 500: 7,301.33; Dow: 49,574.63; Nasdaq Composite: 24,888.18](https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/).
+- **USD/JPY:** [161.50](https://api.frankfurter.dev/v1/2026-12-18?from=USD&to=JPY) (ECB-based reference rate, Dec. 18). **WTI crude:** January futures [settled at $81.25 a barrel, down 0.32% on Dec. 18](https://www.thestar.com.my/news/world/2026/12/19/crude-futures-settle-mixed), but were above the [Dec. 14 settlement of $77.52](https://www.spragueenergy.com/wp-content/uploads/2026/12/Sprague-Oil-MarketWatch-12.15.26-1.pdf).
 
 ## Stocks in Focus
 
 - **Semiconductors (Nvidia, Broadcom):** A volatile month, with a low and then a rebound as investors weigh AI spending against valuations.
-- **Ford (Europe):** The company said it will [end vehicle production in Cologne by 2028](https://electrive.com/2026/12/01/ford-to-end-vehicle-production-in-cologne-by-2028), affecting about 2,300 jobs, citing costs and competition from Chinese rivals.
+- **Ford (Europe):** Ford said on Dec. 1 that it will [end vehicle production at its Cologne Niehl plant in June 2028](https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement), affecting about 2,300 positions. It cited production costs and competition from Chinese manufacturers. The plant will continue making components and parts.
 
 *Not a recommendation to buy or sell any security.*
 
@@ -37,15 +37,18 @@ Friday's rally looks strong, but context matters: it followed a sharp sell-off, 
 <div class="post-sources" markdown="1">
 
 **Sources:**
-- [GSM Global News — S&P 500 gains 1.46% to 7,301.33](https://gsmglobalnews.com/article/d20261219-sub13704-stocks1.html)
-- [The Boston Report — Stocks Gain 3.3% for the Week](https://thebostonreport.com/2026/12/19/sp-500-gains-3-3-for-the-week-after-its-best-three-days-since-april-2025/)
-- [StockCircle — Best 3-day rally since April 2025](https://stockcircle.com/feed/stocks-just-pulled-off-their-best-3-day-rally-since-april-2025-flipping-a-8df6b154)
-- [Wall Street Feed — Week in review](https://wallstfeed.com/week-in-review-correction-to-weekly-gain-chip-stocks-rebound-central-banks-raise-rates/)
-- [Cboe — Chip Stocks Bounce but Week's Damage Is Done](https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/)
-- [OANDA Japan — BOJ December 2026 review](https://www.oanda.jp/lab-education/market_news/boj-dec-2026-review/)
-- [Kabutan — Nikkei close, Dec. 18](https://kabutan.jp/news/marketnews/?b=n202612181075)
-- [electrive — Ford to end vehicle production in Cologne by 2028](https://electrive.com/2026/12/01/ford-to-end-vehicle-production-in-cologne-by-2028)
-- Market data: [frankfurter API](https://api.frankfurter.app/), Yahoo Finance
+- [AP via WRAL: Dec. 18 U.S. index closes and weekly changes](https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/)
+- [TheStreet: S&P 500’s three-day gain](https://pro.thestreet.com/stock-market-today/2026-12-18)
+- [DoubleLine: U.S. index returns for the week through Dec. 11](https://doubleline.com/wp-content/uploads/December-2026-Week-2.pdf)
+- [Axios: Nvidia’s Dec. 15 low](https://www.axios.com/2026/12/16/jensen-huang-howard-lutnick)
+- [Cboe: Broadcom and the Dec. 11 chip-stock rebound](https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done)
+- [Bank of Japan: Dec. 18 monetary policy decision](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf)
+- [AP: BOJ’s third rate increase of the year](https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c)
+- [Frankfurter: Dec. 18 ECB-based USD/JPY rate](https://api.frankfurter.dev/v1/2026-12-18?from=USD&to=JPY)
+- [Kabutan: Dec. 18 Nikkei 225 close](https://s.kabutan.jp/news/n202612181075/)
+- [Xinhua via The Star: Dec. 18 crude futures settlements](https://www.thestar.com.my/news/world/2026/12/19/crude-futures-settle-mixed)
+- [Sprague: Dec. 14 crude futures settlements](https://www.spragueenergy.com/wp-content/uploads/2026/12/Sprague-Oil-MarketWatch-12.15.26-1.pdf)
+- [Ford: Cologne Niehl vehicle production announcement](https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement)
 
 </div>
 
