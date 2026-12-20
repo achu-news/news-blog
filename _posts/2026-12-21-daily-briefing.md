@@ -2,7 +2,7 @@
 layout: post
 lang: ja
 title: "日銀が1.5%へ利上げ、約31年ぶりの高水準｜12月21日のニュースとお金"
-date: 2026-12-21 07:55:00 +0900
+date: 2026-12-21 07:38:00 +0900
 categories: [ニュース, 経済]
 headline: "日銀が1.5%へ利上げ、約31年ぶりの高水準"
 permalink: /2026/12/21/daily-briefing/
