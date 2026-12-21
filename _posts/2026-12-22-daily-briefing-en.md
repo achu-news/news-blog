@@ -1,54 +1,63 @@
 ---
 layout: post
 lang: en
-title: "Congress Passes AI Chip Export Curbs After Nvidia Scandal — December 22, 2026"
+title: "Congress Passes AI Chip Export Controls Bill — December 22, 2026"
 date: 2026-12-22 07:37:23 +0900
-headline: "Congress Passes AI Chip Export Curbs After Nvidia Scandal"
+headline: "Congress Passes AI Chip Export Controls Bill"
 permalink: /2026/12/22/daily-briefing/
 ---
 
 ## Top U.S. Stories
 
-- **Congress passes AI chip export curbs.** The House [voted 331-0](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o) on Monday, a day after the Senate passed the package unanimously. It tightens controls on advanced AI chips, requires tracking to prevent smuggling and restricts exports of chipmaking equipment. President Trump has not said whether he will sign it.
-  *Why it matters:* The margin is veto-proof, so Nvidia and other chipmakers should plan for tighter China sales rules whatever the White House decides.
-- **Nvidia is at the center of the push.** [NPR reports](https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill) the effort regained momentum after CEO Jensen Huang admitted to Congress that some of Nvidia's most advanced chips were diverted to China.
-- **Stocks rise again.** The S&P 500 gained 0.7% to [7,349.16](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12212026-nid21122026/), the Dow rose 0.5% to 49,799.83 and the Nasdaq added 0.5% to 25,017.28.
-  *Why it matters:* The S&P 500 is up 7.4% for the year, and the rebound has now stretched across several sessions despite a [Fed rate hike earlier this month](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm).
-- **The Fed raised rates on Dec. 9.** The FOMC voted 12-0 to lift the target range by a quarter point to 4%–4.25%, saying inflation "remains elevated."
-- **Ukraine says it halted rail traffic to Crimea.** Kyiv says strikes on the Kerch Bridge [completely stopped rail service](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo); Russian-installed officials say short-distance trains still run.
+- **Congress passes an AI chip export-control bill.** The House [passed it 331–0](https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7) on Monday, a day after the Senate [approved it unanimously](https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/). The bill would tighten restrictions on sales of advanced AI chips, require chip tracking and expand cooperation with allies on exports of chipmaking equipment. It goes to President Donald Trump and is not yet law.
+  *Why it matters:* If enacted, the bill would tighten rules on advanced chip sales to China.
+- **The bill follows scrutiny of Nvidia.** [NPR reported](https://www.upr.org/npr-news/2026-12-01/lawmakers-describe-willful-blindness-by-nvidias-huang-about-national-security) that Rep. Gregory Meeks said Nvidia CEO Jensen Huang acknowledged to Congress that some advanced AI chips had been diverted to China.
+- **U.S. stocks rise for a fourth straight session.** The S&P 500 gained 0.7% to [7,349.16](https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18), the Dow rose 0.5% to 49,799.83 and the Nasdaq Composite added 0.5% to 25,017.28.
+  *Why it matters:* The S&P 500 is up 7.4% for the year, even after a [Fed rate hike earlier this month](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm).
+- **The Fed raised rates on Dec. 9.** The FOMC voted 12–0 to lift its target range by a quarter percentage point to 4.00%–4.25% and said inflation was still elevated.
+- **Some rail service resumes on the Kerch Bridge.** Ukraine said its attack had halted rail traffic to Crimea. On Monday, a Russian-installed official said [short-distance trains had resumed running](https://apnews.com/article/5eb09f378176d3773f8dfd20aa4b684d).
 
 ## Compass Insight
 
-Rates are rising almost everywhere, yet stocks keep climbing. The Fed hiked on Dec. 9, the ECB on Dec. 17 and the Bank of Japan on Dec. 18, and still all three major U.S. indexes rose on Monday. The likely common thread is AI enthusiasm, which is overpowering the drag from higher borrowing costs for now.
+The Fed announced a rate hike on Dec. 9, the ECB on Dec. 17 and the Bank of Japan on Dec. 18. Even so, all three major U.S. indexes rose on Monday, helped by [a rebound in some AI-related stocks](https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2).
 
-Two things to watch. In the short term, the chip bill's fate: a signature or a veto fight will shape sentiment for chip names into year-end. Over the medium term, the question is whether equity valuations can keep absorbing a higher-for-longer rate path, with the next FOMC meeting on Jan. 26–27. For households, higher policy rates tend to feed through to mortgage and credit-card costs with a lag. This is analysis, not investment advice.
+In the short term, chipmakers are watching what happens to the export bill. Over the medium term, the question is how stocks will respond if rates stay higher for longer. The next FOMC meeting is scheduled for [Jan. 26–27, 2027](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm). Higher policy rates can feed through to mortgage and credit-card costs with a lag. This is analysis, not investment advice.
 
 ## Markets
 
-- **U.S. equities (Dec. 21 close):** S&P 500 7,349.16 (+0.7%), Dow 49,799.83 (+0.5%), Nasdaq 25,017.28 (+0.5%) per [AP via La Nacion](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12212026-nid21122026/).
-- **Japan:** The Nikkei 225 closed at [61,438.76](https://kabutan.jp/stock/?code=0000), up 1.58%, in its first session after the BOJ lifted its policy rate to 1.5%.
-- **Currency:** USD/JPY was [161.62](https://api.frankfurter.app/latest?from=USD&to=JPY) on the ECB reference rate for Dec. 21.
-- **Oil:** Brent was around [$90.57](https://www.nationthailand.com/news/world/40074861) in early Asian trading Monday as Iran stepped up tanker attacks (intraday figure, not a settlement).
-- **Europe:** The ECB [raised its deposit rate to 2.75%](https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/) on Dec. 17 while the Bank of England held at 4.00% in a 5–4 vote.
+- **U.S. equities (Dec. 21 close):** [S&P 500 7,349.16 (+0.7%), Dow 49,799.83 (+0.5%), Nasdaq Composite 25,017.28 (+0.5%)](https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18).
+- **Japan:** The Nikkei 225 rose 1.58% on Monday to [61,438.76](https://s.kabutan.jp/news/n202612211123/), after the BOJ [raised its policy rate to around 1.5%](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf) on Friday.
+- **Currency:** USD/JPY was [161.62 on Dec. 21, up from 161.50 on Dec. 18](https://api.frankfurter.dev/v1/2026-12-18..2026-12-21?from=USD&to=JPY), based on ECB reference rates.
+- **Oil:** Brent rose 0.66% to [settle at $90.61 a barrel](https://beta.financialjuice.com/news/3h7Hky/brent-crude-futures-settle-at-90-61-bbl-up-59-cents-0-66) on Monday after trading at [$90.57 in early Asian trading](https://www.nationthailand.com/news/world/40074861) amid concerns about shipping disruptions.
+- **Europe:** On Dec. 17, the ECB [announced that its deposit facility rate would rise to 2.75% on Dec. 23](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html), while the Bank of England [held at 4.00% in a 5–4 vote](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026).
 
 ## Stocks in Focus
 
-- **Nvidia and chip stocks:** In the spotlight for the export-control bill. Nvidia was also reported up more than 10% on Dec. 17 during a tech rebound.
-- **Energy:** Brent near $90 on Gulf tanker-attack headlines, even as some forecasters flag a supply glut in 2027.
+- **Nvidia and chip stocks:** The export-control bill could affect advanced chip sales to China if it becomes law. Nvidia shares [rose 11.75% on Dec. 17](https://www.investing.com/equities/nvidia-corp-historical-data) during a tech rebound.
+- **Energy:** Brent traded near $90 as tanker attacks raised supply concerns, even as [the International Energy Agency expects supply to exceed demand in 2027](https://www.fidelity.com/news/article/default/202612110407RTRSNEWSCOMBINED_KBN3XG0Y5-OUSBS_1).
 
 *This is not a recommendation to buy or sell any security.*
 
 <div class="post-sources" markdown="1">
 
 **Sources:**
-- [BBC: US Congress passes AI chip export restrictions](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o)
-- [NPR: What's in the bill limiting Nvidia chip sales to China](https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill)
-- [AP via La Nacion: How major US stock indexes fared Monday 12/21/2026](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12212026-nid21122026/)
-- [Federal Reserve: FOMC statement, December 9, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
-- [investingLive: ECB hikes, Bank of England holds](https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/)
-- [BBC: Ukraine says strikes on Crimean Bridge halted rail traffic](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo)
-- [Kabutan: Nikkei 225](https://kabutan.jp/stock/?code=0000)
-- Market data: [frankfurter API](https://api.frankfurter.app/) / [The Nation Thailand](https://www.nationthailand.com/news/world/40074861)
+- [AP: House passes AI chip export-control bill](https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7)
+- [Sen. Tom Cotton’s office: Senate passage of the export-control bill](https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/)
+- [NPR via Utah Public Radio: Jensen Huang’s congressional testimony](https://www.upr.org/npr-news/2026-12-01/lawmakers-describe-willful-blindness-by-nvidias-huang-about-national-security)
+- [AP: Dec. 21 U.S. index closes](https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18)
+- [Federal Reserve: Dec. 9 FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+- [AP: Some rail services resume on the Kerch Bridge](https://apnews.com/article/5eb09f378176d3773f8dfd20aa4b684d)
+- [AP: Dec. 21 market rebound and crude prices](https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2)
+- [Federal Reserve: 2027 FOMC meeting schedule](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm)
+- [Kabutan: Dec. 21 Nikkei 225 close](https://s.kabutan.jp/news/n202612211123/)
+- [Bank of Japan: Dec. 18 monetary policy decision](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf)
+- [Frankfurter: ECB-based USD/JPY rates for Dec. 18 and 21](https://api.frankfurter.dev/v1/2026-12-18..2026-12-21?from=USD&to=JPY)
+- [FinancialJuice: Dec. 21 Brent crude settlement](https://beta.financialjuice.com/news/3h7Hky/brent-crude-futures-settle-at-90-61-bbl-up-59-cents-0-66)
+- [The Nation: Brent crude in early Asian trading](https://www.nationthailand.com/news/world/40074861)
+- [ECB: Dec. 17 monetary policy decisions](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)
+- [Bank of England: December monetary policy decision](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026)
+- [Investing.com: Nvidia historical share prices](https://www.investing.com/equities/nvidia-corp-historical-data)
+- [Reuters: IEA’s 2027 outlook for the oil market](https://www.fidelity.com/news/article/default/202612110407RTRSNEWSCOMBINED_KBN3XG0Y5-OUSBS_1)
 
 </div>
 
