@@ -2,7 +2,7 @@
 layout: post
 lang: ja
 title: "米中休戦延長でNYダウ上昇、日経平均は半導体安で反落｜12月26日のニュースとお金"
-date: 2026-12-26 07:50:00 +0900
+date: 2026-12-26 07:30:00 +0900
 categories: [ニュース, 経済]
 headline: "米中休戦延長でNYダウ上昇、日経平均は半導体安で反落"
 permalink: /2026/12/26/daily-briefing/

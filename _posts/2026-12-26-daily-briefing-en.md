@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "Dow Climbs on U.S.-China Truce Extension as Tokyo Stocks Slip — December 26, 2026"
-date: 2026-12-26 07:50:00 +0900
+date: 2026-12-26 07:30:00 +0900
 headline: "Dow Climbs on U.S.-China Truce Extension as Tokyo Stocks Slip"
 permalink: /2026/12/26/daily-briefing/
 ---
