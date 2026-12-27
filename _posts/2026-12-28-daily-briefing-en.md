@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "Wall Street Rises Before Christmas as U.S. and China Extend Trade Truce — December 28, 2026"
-date: 2026-12-28 07:50:00 +0900
+date: 2026-12-28 07:38:00 +0900
 headline: "Wall Street Rises Before Christmas as U.S. and China Extend Trade Truce"
 permalink: /2026/12/28/daily-briefing/
 ---
