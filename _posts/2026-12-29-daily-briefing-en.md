@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "Dow Slips in Thin Holiday Trade as Japan Unveils Record Budget — December 29, 2026"
-date: 2026-12-29 07:45:00 +0900
+date: 2026-12-29 07:30:00 +0900
 headline: "Dow Slips in Thin Holiday Trade as Japan Unveils Record Budget"
 permalink: /2026/12/29/daily-briefing/
 ---
