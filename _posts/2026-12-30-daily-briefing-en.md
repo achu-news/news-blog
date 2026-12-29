@@ -1,47 +1,52 @@
 ---
 layout: post
 lang: en
-title: "U.S. Cuba strike draws emergency UN meeting as Wall Street slips — December 30, 2026"
+title: "UN Meets Over U.S. Airstrikes on Cuba — December 30, 2026"
 date: 2026-12-30 07:37:44 +0900
-headline: "U.S. Cuba strike draws emergency UN meeting as Wall Street slips"
+headline: "UN Meets Over U.S. Airstrikes on Cuba"
 permalink: /2026/12/30/daily-briefing/
 ---
 
 ## Top U.S. Stories
 
-- **Cuba strike at the UN.** The UN Security Council held an emergency session on Dec. 29 over [U.S. airstrikes on Cuba](https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law). U.S. Ambassador Mike Waltz [defended the strikes](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack), while Cuba's envoy said his country poses no threat. The council took no action. *Why it matters:* a new Caribbean flashpoint adds geopolitical risk on top of the Middle East, and analysts note it could affect shipping lanes and oil sentiment.
-- **Wall Street ends lower.** Big Tech weighed on stocks; the S&P 500 [fell 0.3%](https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/) and about 58% of its members closed in the red. *Why it matters:* it extends losses in a holiday-shortened week and leaves the index below its October record.
-- **Iran standoff persists.** Tehran says it will not negotiate unless sanctions are lifted and the U.S. naval blockade ends, while [tanker attacks continue](https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html) near the Strait of Hormuz. *Why it matters:* a prolonged impasse keeps a risk premium in oil prices and fuels inflation worries.
-- **Ukraine prisoner swap.** Russia and Ukraine are expected to [swap 700 prisoners each](https://abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344) as a two-day New Year truce begins on Dec. 30, though Kyiv warns of a major Russian missile strike beforehand.
+- **UN Security Council meets over U.S. airstrikes on Cuba.** At the Dec. 29 emergency session, [U.S. Ambassador Mike Waltz defended the strikes and Cuba's envoy rejected the claim that his country posed a threat](https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895). UN Secretary-General António Guterres [said the strikes violated international law](https://www.un.org/sg/fr/node/401528). The council took no action. *Why it matters:* U.S. officials cited risks to shipping, but [energy analysts told Axios they saw little risk to U.S. energy exports](https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat).
+- **Wall Street ends lower.** Big Tech weighed on stocks. The [S&P 500 fell about 0.3%, and about 58% of its stocks closed lower](https://apnews.com/article/a258be904578b15928e8122c9aebd531). *Why it matters:* The decline extended losses in a holiday-shortened week and left the index below its October record.
+- **Iran standoff persists.** Iran's foreign ministry said it [would not negotiate unless sanctions were lifted and the U.S. naval blockade ended](https://theprint.in/world/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended/3138881/). [Tanker attacks continued near the Strait of Hormuz](https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/), keeping attention on the risk to oil supplies.
+- **Ukraine prisoner swap.** President Trump said Russia and Ukraine were expected to [exchange 700 prisoners each on Dec. 30–31](https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391). The separate [New Year ceasefire is planned for Dec. 31 through Jan. 2, local time](https://apnews.com/article/0623d819e8b66487020f87b498a89173). Kyiv warned that Russia could launch a major attack beforehand.
 
 ## Compass Insight
 
-Today's thread is that headline risk is plentiful but markets are not panicking. Cuba, Hormuz and Ukraine all made news, yet oil gave back an early gain and settled lower. That suggests traders see supply as still flowing. In the short term, thin year-end trading can magnify sudden moves, and investors may keep trimming richly valued tech after a strong year. Over the medium term, watch whether Middle East tension finally lifts crude and whether central banks stay on hold. For households, a weak yen and firm energy prices are what could show up in bills in the new year.
+Brent crude [rose more than 1% intraday](https://forbesmiddleeast.com/industry/energy/brent-falls-below-90-as-dollar-firms-despite-hormuz-tanker-attacks) after reports of tanker attacks, then settled lower. Bloomberg reported that [Middle Eastern crude continued to flow through the Strait of Hormuz](https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/). Thin year-end trading can magnify swings, and big tech weighed on U.S. stock indexes on Dec. 29. Over the medium term, oil supply and central bank decisions remain worth watching. For households in Japan, a weak yen can make imported energy and food more expensive.
 
 ## Markets
 
-- **S&P 500:** 7,393.40, down 0.3%. **Dow:** 50,455.94, down 0.1%. **Nasdaq:** 24,936.33, down 0.6% ([AP](https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/)).
-- **Oil:** WTI settled at $78.93 (down 1.2%) and Brent at $89.37 ([The Circuitry](https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t)).
-- **Japan:** the Nikkei 225 rose 1.35% to [60,755.81](https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-35-prozent-higher-at-60-755-81-on-chip-rebound/70708917) on a chip-stock rebound.
-- **USD/JPY:** [162.79](https://api.frankfurter.app/latest?from=USD&to=JPY) (ECB reference rate, Dec. 29).
+- **U.S. stocks (Dec. 29 close):** [S&P 500: 7,393.40, down about 0.3%; Dow: 50,455.94, down about 0.1%; Nasdaq Composite: 24,936.33, down about 0.6%](https://apnews.com/article/a258be904578b15928e8122c9aebd531).
+- **Oil (Dec. 29 settlements):** [February WTI fell 1.2% to $78.93 per barrel, and February Brent fell 0.9% to $89.37](https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/).
+- **Japan:** The Nikkei 225 [rose 1.35% to 60,755.81 on Dec. 29](https://s.minkabu.jp/news/4694778) as chip stocks rebounded. [Dec. 30 is Tokyo's last trading day of the year](https://www.jpx.co.jp/english/corporate/news/news-releases/0061/20261127-01.html).
+- **USD/JPY:** [162.79 on Dec. 29, up from 162.57 on Dec. 28](https://api.frankfurter.dev/v1/2026-12-28..2026-12-29?from=USD&to=JPY), based on ECB reference rates.
 
 ## Stocks in Focus
 
-- **Alphabet and Netflix** fell [1.6% and 2.4%](https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/) as richly valued tech names led the market lower.
+- **Alphabet and Netflix** fell [1.6% and 2.4%, respectively](https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6), as large tech stocks weighed on the market.
 
 *Not a recommendation to buy or sell any security.*
 
 <div class="post-sources" markdown="1">
 
 **Sources:**
-- [Al Jazeera: UN Security Council members spar over US strike on Cuba](https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law)
-- [NPR: U.S. defends Cuba strikes at the U.N. Security Council](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack)
-- [AP via WTOP: How major US stock indexes fared Tuesday 12/29/2026](https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/)
-- [CNBC: Oil prices steady, though Hormuz tanker attacks revive some supply concerns](https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html)
-- [ABC News (Australia): Russia and Ukraine to hold prisoner swap](https://abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344)
-- [The Circuitry: Brent settles at $89.37 and WTI at $78.93](https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t)
-- [ad-hoc-news: Nikkei 225 closes 1.35% higher](https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-35-prozent-higher-at-60-755-81-on-chip-rebound/70708917)
-- Market data: [frankfurter API](https://api.frankfurter.app/)
+- [AP: UN Security Council emergency meeting on U.S. strikes in Cuba](https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895)
+- [United Nations: Dec. 29 briefing and Secretary-General's remarks](https://www.un.org/sg/fr/node/401528)
+- [Axios: Analysts assess risks to U.S. energy shipments near Cuba](https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat)
+- [AP: Dec. 29 U.S. stock index closes](https://apnews.com/article/a258be904578b15928e8122c9aebd531)
+- [Reuters: Iran's conditions for talks](https://theprint.in/world/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended/3138881/)
+- [Bloomberg via Rigzone: Dec. 29 oil futures settlements and crude flows](https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/)
+- [Forbes Middle East: Dec. 29 intraday moves in oil futures](https://forbesmiddleeast.com/industry/energy/brent-falls-below-90-as-dollar-firms-despite-hormuz-tanker-attacks)
+- [ABC News: Trump's announcement of the prisoner exchange](https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391)
+- [AP: Prisoner exchange and planned New Year ceasefire](https://apnews.com/article/0623d819e8b66487020f87b498a89173)
+- [Kabutan via Minkabu: Dec. 29 Tokyo stock market close](https://s.minkabu.jp/news/4694778)
+- [Japan Exchange Group: Tokyo's last trading day of 2026](https://www.jpx.co.jp/english/corporate/news/news-releases/0061/20261127-01.html)
+- [Frankfurter: Dec. 28 and 29 ECB-based dollar-yen rates](https://api.frankfurter.dev/v1/2026-12-28..2026-12-29?from=USD&to=JPY)
+- [AP: Dec. 29 U.S. stock market report and company moves](https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6)
 
 </div>
 
