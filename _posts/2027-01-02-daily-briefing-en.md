@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "Wall Street ends 2026 up single digits as Iran strike reports jolt oil — January 2, 2027"
-date: 2027-01-02 07:58:00 +0900
+date: 2027-01-02 07:40:00 +0900
 headline: "Wall Street ends 2026 up single digits as Iran strike reports jolt oil"
 permalink: /2027/01/02/daily-briefing/
 ---
